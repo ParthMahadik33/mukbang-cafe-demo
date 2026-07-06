@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Mukbang Cafe in Malad West, Mumbai is famous for its 12 signature varieties of sizzling, piping hot sizzlers. Indulge in large portions and bold flavors.">
+    <title>The Mukbang Cafe | 12 Varieties of Sizzlers | Malad West, Mumbai</title>
+    <!-- Google Fonts: Bebas Neue, Outfit, Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="preloader-logo">
+            <h1 class="preloader-title">THE MUKBANG CAFE</h1>
+            <div class="steam-container">
+                <span class="steam-line line-1"></span>
+                <span class="steam-line line-2"></span>
+                <span class="steam-line line-3"></span>
+            </div>
+            <div class="loader-track">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="preloader-subtitle">Sizzling Up 12 Varieties of Indulgence...</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="nav-logo">
+                <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="logo-img">
+                <span class="logo-text">MUKBANG<span>CAFE</span></span>
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#sizzlers" class="nav-link">Sizzlers</a></li>
+                <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item nav-cta-mobile">
+                    <a href="#contact" class="btn btn-primary btn-cta">Visit Us</a>
+                </li>
+            </ul>
+            <div class="nav-cta-desktop">
+                <a href="#contact" class="btn btn-primary btn-cta">Visit Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="video-overlay"></div>
+        <video autoplay muted loop playsinline class="hero-video" id="hero-video" poster="assets/hero-fallback.jpg">
+            <source src="assets/sizzler-hero.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content scroll-reveal">
+            <span class="hero-badge"><i class="fa-solid fa-fire"></i> Mumbai's Sizzler Hotspot</span>
+            <h1 class="hero-title">THE MUKBANG CAFE</h1>
+            <p class="hero-subtitle">12 Sizzling Varieties, One Unforgettable Bite</p>
+            <p class="hero-desc">Piping hot platters, massive portions, and bold flavors straight to your table in Malad West.</p>
+            <div class="hero-actions">
+                <a href="#sizzlers" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> View Sizzler Menu</a>
+                <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-location-dot"></i> Get Directions</a>
+            </div>
+        </div>
+        <div class="scroll-down-indicator">
+            <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+            <span class="scroll-text">Scroll to Sizzle</span>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper scroll-reveal-left">
+                    <img src="assets/about-cafe.jpg" alt="Piping hot sizzler at The Mukbang Cafe" class="about-img">
+                    <div class="experience-badge">
+                        <span class="badge-num">12</span>
+                        <span class="badge-text">Sizzler<br>Varieties</span>
+                    </div>
+                </div>
+                <div class="about-info scroll-reveal-right">
+                    <span class="section-tagline">Our Story</span>
+                    <h2 class="section-title">Serving Malad's Most Social-Famous Sizzlers</h2>
+                    <p class="about-text-lead">Located in the heart of Malad West, The Mukbang Cafe has become the ultimate food destination for food content creators and local foodies alike.</p>
+                    <p class="about-text">We don't believe in subtle flavor profiles. We believe in extreme heat, massive portions, bubbling cheeses, and smoky aromas that fill the room before your plate even arrives. Inspired by the visual, sensory indulgence of "mukbang" culture, we wanted to create sizzlers that aren't just a meal—they are a show.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-cloud"></i></div>
+                            <div>
+                                <h3>Extra Hot Steam</h3>
+                                <p>Every sizzler arrives smoking hot, creating that perfect Instagram moment.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-weight-hanging"></i></div>
+                            <div>
+                                <h3>Huge Portions</h3>
+                                <p>Large sharing sizes packed with veggies, fries, rice, and delicious gravies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="instagram-invite">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>Tag us on your stories: <strong>@TheMukbangCafe</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIZZLERS SECTION -->
+    <section id="sizzlers" class="sizzlers section-padding">
+        <div class="steam-bg-overlay"></div>
+        <div class="container">
+            <div class="section-header text-center scroll-reveal">
+                <span class="section-tagline">Our Signature Specialty</span>
+                <h2 class="section-title">The 12 Sizzling Icons</h2>
+                <p class="section-subtitle">We have mastered the art of the hot iron platter. Explore our range of 12 distinct vegetarian and fusion sizzlers, cooked to bubbling perfection.</p>
+            </div>
+            
+            <div class="sizzler-grid">
+                <!-- Card 1 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-1.jpg" alt="The Bombay Masala Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag spicy-tag"><i class="fa-solid fa-pepper-hot"></i> Local Fusion</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Bombay Masala Sizzler</h3>
+                        <p class="sizzler-desc">Spicy pan-grilled potato cutlets, seasoned vegetables, and herb-buttered rice topped with a rich, street-style Mumbai masala gravy.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹420</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="sizzler-card scroll-reveal best-seller">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-2.jpg" alt="The Paneer Shashlik Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag bestseller-tag"><i class="fa-solid fa-star"></i> Best Seller</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Paneer Shashlik Sizzler</h3>
+                        <p class="sizzler-desc">Skewered and char-grilled cottage cheese cubes, colorful bell peppers, and red onions served on a bed of buttered herb rice with smoky brown garlic sauce.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹480</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-3.jpg" alt="The Malad West Special Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag chef-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Signature</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Malad West Special Sizzler</h3>
+                        <p class="sizzler-desc">A loaded comfort fusion of pan-grilled vegetable patties, cheesy macaroni pasta, golden crispy fries, and a rich, creamy garlic pepper sauce.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹499</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-4.jpg" alt="The Tandoori Fusion Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag tandoor-tag"><i class="fa-solid fa-drumstick-bite"></i> Clay Oven</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Tandoori Fusion Sizzler</h3>
+                        <p class="sizzler-desc">Tandoor-roasted paneer tikka, spiced grilled tomatoes, mint chutney glaze, and butter pulao served on cabbage leaves over a smoking hot plate.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹490</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="sizzler-card scroll-reveal best-seller">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-3.jpg" alt="The Cheesy Peri-Peri Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag bestseller-tag"><i class="fa-solid fa-fire"></i> Most Ordered</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Cheesy Peri-Peri Sizzler</h3>
+                        <p class="sizzler-desc">Golden fries, exotic vegetables, and soft paneer cubes drowned in a fiery peri-peri gravy, topped with bubble-wrapped, melted mozzarella cheese.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹520</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-2.jpg" alt="The Triple Schezwan Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag spicy-tag"><i class="fa-solid fa-pepper-hot"></i> Spicy</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Triple Schezwan Sizzler</h3>
+                        <p class="sizzler-desc">Spicy Schezwan fried rice and wok-tossed noodles combo, topped with crispy vegetable manchurian balls, stir-fried greens, and fiery Schezwan gravy.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹480</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-4.jpg" alt="The Mexican Smoke Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag exotic-tag"><i class="fa-solid fa-earth-americas"></i> Mexican</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Mexican Smoke Sizzler</h3>
+                        <p class="sizzler-desc">Zesty Mexican tomato rice, loaded kidney bean chili, paneer cubes, roasted corn, crunchy nachos, and sour cream on a sizzling platter.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹470</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-1.jpg" alt="The Italian Herb & Alfredo Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag cream-tag"><i class="fa-solid fa-cheese"></i> Creamy</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Italian Herb & Alfredo Sizzler</h3>
+                        <p class="sizzler-desc">Grilled cottage cheese steak served with rich, creamy white Alfredo penne pasta, buttered sweetcorn, broccoli florets, and toasted garlic bread.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹510</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-4.jpg" alt="The BBQ Cottage Cheese Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag bbq-tag"><i class="fa-solid fa-drumstick-bite"></i> Smoky</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The BBQ Cottage Cheese Sizzler</h3>
+                        <p class="sizzler-desc">Thick cottage cheese steaks glazed with rich, smoky house barbecue sauce, served with caramelized onions, grilled tomatoes, and fluffy mashed potatoes.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹490</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="sizzler-card scroll-reveal best-seller">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-2.jpg" alt="The Mukbang Monster Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag monster-tag"><i class="fa-solid fa-crown"></i> Mukbang Special</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Mukbang Monster Sizzler</h3>
+                        <p class="sizzler-desc">Our largest, heaviest platter: double paneer steaks, loaded mixed vegetables, cheese-burst topping, double fries, served with two signature smoky sauces.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹599</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-1.jpg" alt="The Classic Indo-Chinese Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag oriental-tag"><i class="fa-solid fa-bowl-food"></i> Indo-Chinese</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Classic Indo-Chinese Sizzler</h3>
+                        <p class="sizzler-desc">Classic vegetable fried rice, hot garlic noodles, crispy baby corn stir-fry, dry veg manchurian balls, served with a hot soy-garlic sizzler sauce.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹460</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="sizzler-card scroll-reveal">
+                    <div class="sizzler-img-box">
+                        <img src="assets/sizzler-3.jpg" alt="The Veggie Supreme Sizzler" class="sizzler-card-img">
+                        <span class="sizzler-tag light-tag"><i class="fa-solid fa-seedling"></i> Healthy Choice</span>
+                    </div>
+                    <div class="sizzler-card-body">
+                        <h3 class="sizzler-name">The Veggie Supreme Sizzler</h3>
+                        <p class="sizzler-desc">Skewered and grilled exotic greens (zucchini, mushrooms, broccoli, baby corn, asparagus) served on a bed of steamed brown rice with herb-butter glaze.</p>
+                        <div class="sizzler-footer">
+                            <span class="sizzler-price">₹450</span>
+                            <span class="sizzler-veg"><i class="fa-solid fa-leaf"></i> Veg</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL MENU SECTION -->
+    <section id="menu" class="full-menu section-padding">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal">
+                <span class="section-tagline">Not Just Sizzlers</span>
+                <h2 class="section-title">Beyond The Iron Platter</h2>
+                <p class="section-subtitle">Complement your sizzling meal with our handpicked selection of Mexican dishes, mouthwatering sides, and thick milkshakes.</p>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <div class="menu-tabs scroll-reveal">
+                <button class="tab-btn active" data-tab="mexican" id="tab-mexican">Mexican Dishes</button>
+                <button class="tab-btn" data-tab="sides" id="tab-sides">Sides & Munchies</button>
+                <button class="tab-btn" data-tab="shakes" id="tab-shakes">Thick Shakes & Mocktails</button>
+            </div>
+
+            <!-- Tabs Content -->
+            <div class="menu-content-wrapper scroll-reveal">
+                
+                <!-- Tab: Mexican -->
+                <div class="tab-content active" id="content-mexican">
+                    <div class="menu-grid">
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Mukbang Loaded Nachos</h3>
+                                <p class="menu-item-desc">Tortilla chips piled with refried beans, hot cheese sauce, fresh pico de gallo, jalapeños, and sour cream.</p>
+                            </div>
+                            <span class="menu-item-price">₹240</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Cheesy Baked Enchiladas</h3>
+                                <p class="menu-item-desc">Corn tortillas stuffed with spiced corn and beans, baked in a rich tomato salsa and loaded mozzarella.</p>
+                            </div>
+                            <span class="menu-item-price">₹290</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Paneer & Corn Quesadillas</h3>
+                                <p class="menu-item-desc">Flour tortillas stuffed with marinated paneer, sweetcorn, and melted cheddar, grilled to a crisp.</p>
+                            </div>
+                            <span class="menu-item-price">₹270</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Exotic Taco Platter</h3>
+                                <p class="menu-item-desc">Three crispy corn shells filled with seasoned cottage cheese, shredded lettuce, cheese, and spicy salsa.</p>
+                            </div>
+                            <span class="menu-item-price">₹280</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Sides -->
+                <div class="tab-content" id="content-sides">
+                    <div class="menu-grid">
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Supreme Garlic Bread</h3>
+                                <p class="menu-item-desc">Four slices of toasted baguette topped with garlic butter, mixed herbs, and a thick layer of melted mozzarella.</p>
+                            </div>
+                            <span class="menu-item-price">₹180</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Loaded Cheesy Fries</h3>
+                                <p class="menu-item-desc">Golden potato fries loaded with liquid cheddar cheese, spring onions, and a sprinkle of peri-peri spice.</p>
+                            </div>
+                            <span class="menu-item-price">₹220</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Crispy Mozzarella Sticks</h3>
+                                <p class="menu-item-desc">Crumb-fried mozzarella sticks served with a tangy marinara dipping sauce (6 pieces).</p>
+                            </div>
+                            <span class="menu-item-price">₹210</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Spiced Crispy Onion Rings</h3>
+                                <p class="menu-item-desc">Thick-cut, batter-fried onion rings dusted with dry garlic and chili seasoning, served with mayo.</p>
+                            </div>
+                            <span class="menu-item-price">₹160</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: Shakes & Drinks -->
+                <div class="tab-content" id="content-shakes">
+                    <div class="menu-grid">
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Signature Nutella Thickshake</h3>
+                                <p class="menu-item-desc">Creamy chocolate shake blended with genuine Nutella spread, topped with whipped cream and hazelnut syrup.</p>
+                            </div>
+                            <span class="menu-item-price">₹220</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Mango Blast Thickshake</h3>
+                                <p class="menu-item-desc">A rich, creamy summer special thickshake made with fresh Alphonso mango pulp and vanilla ice cream.</p>
+                            </div>
+                            <span class="menu-item-price">₹210</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Classic Oreo Mint Shake</h3>
+                                <p class="menu-item-desc">Oreo cookies blended with vanilla ice cream and a refreshing splash of mint extract, topped with cookie crumbs.</p>
+                            </div>
+                            <span class="menu-item-price">₹190</span>
+                        </div>
+                        <div class="menu-item-card">
+                            <div class="menu-item-info">
+                                <h3 class="menu-item-name">Red Velvet Cheese Shake</h3>
+                                <p class="menu-item-desc">Indulgent shake made with real red velvet cake crumble and cream cheese, a liquid dessert delight.</p>
+                            </div>
+                            <span class="menu-item-price">₹230</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal">
+                <span class="section-tagline">Visual Treat</span>
+                <h2 class="section-title">The Mukbang Feed</h2>
+                <p class="section-subtitle">A glimpse of the sizzling visual drama that unfolds daily at our tables. Click on any image to open the lightbox.</p>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-grid scroll-reveal">
+                <div class="gallery-item" data-index="1">
+                    <img src="assets/gallery/gallery-1.jpg" alt="Sizzling Paneer Shashlik closeup" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="assets/gallery/gallery-2.jpg" alt="Steaming Schezwan noodles on platter" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="assets/gallery/gallery-3.jpg" alt="Cheesy peri peri fries pulling apart" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <img src="assets/gallery/gallery-4.jpg" alt="Exotic Mexican sizzler served hot" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <img src="assets/gallery/gallery-5.jpg" alt="Cozy cafe environment with neon glow" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <img src="assets/gallery/gallery-6.jpg" alt="Signature Mukbang sizzler serving" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" id="lightbox-img" alt="Lightbox Large view">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- REVIEWS SECTION -->
+    <section id="reviews" class="reviews section-padding">
+        <div class="steam-bg-overlay"></div>
+        <div class="container">
+            <div class="section-header text-center scroll-reveal">
+                <span class="section-tagline">Customer Love</span>
+                <h2 class="section-title">What Sizzler Lovers Say</h2>
+                <p class="section-subtitle">Real feedback from local foodies and Instagram food bloggers in Mumbai.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Card 1 -->
+                <div class="review-card scroll-reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Best sizzlers in Malad! The Mukbang Monster Sizzler is huge and absolutely delicious. The smoke effect is perfect for Instagram stories!"</p>
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Rohit Sharma</span>
+                        <span class="reviewer-tag">Malad Food Blogger</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="review-card scroll-reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Tried the Cheesy Peri-Peri Sizzler and it was mind-blowing. The cheese pull was crazy! Service is quick and the vibe is highly energetic."</p>
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Priya Patel</span>
+                        <span class="reviewer-tag">Google Guide</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="review-card scroll-reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-text">"The atmosphere here is amazing. It's always buzzing with energetic music. The Paneer Shashlik Sizzler was cooked to perfection. Definitely coming back!"</p>
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Armaan Malik</span>
+                        <span class="reviewer-tag">Local Resident</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="review-card scroll-reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"A food lover's paradise. If you love sizzling hot plates, this is the place to be in Mumbai. 12 varieties is no joke, there's always something new to try!"</p>
+                    <div class="reviewer-info">
+                        <span class="reviewer-name">Simran Kaur</span>
+                        <span class="reviewer-tag">Sizzler Fanatic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & VISIT SECTION -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Details -->
+                <div class="contact-info scroll-reveal-left">
+                    <span class="section-tagline">Come Visit Us</span>
+                    <h2 class="section-title">We are Sizzling in Malad West</h2>
+                    <p class="contact-lead-text">Drop by for an indulgence session, or shoot us a message for table reservations and party bookings.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="detail-text">
+                                <h3>Our Address</h3>
+                                <p>Shop 14, Linkway Estate, New Link Road, Malad West, Mumbai - 400064</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <h3>Phone Number</h3>
+                                <p><a href="tel:+919876543210" class="contact-link">+91 98765 43210</a></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="detail-text">
+                                <h3>Email Address</h3>
+                                <p><a href="mailto:info@themukbangcafe.com" class="contact-link">info@themukbangcafe.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="detail-text">
+                                <h3>Opening Hours</h3>
+                                <p>Tuesday - Sunday: 12:00 PM - 11:30 PM<br><strong>Monday: Closed</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Container -->
+                    <div class="map-container">
+                        <!-- Embedded Google Map targeting Malad West Link Road area -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.169123847249!2d72.83361817584693!3d19.187803348450125!2m3!1f0!2f0!3f0!3m2!1i1025!2i768!4f13.1!3m3!1m2!1s0x3be7b6ff0b5cd68f%3A0xe541cf237b6058e3!2sNew%20Link%20Rd%2C%20Malad%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1720250000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="240" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="The Mukbang Cafe Location Map">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box scroll-reveal-right">
+                    <h3 class="form-title">Send a Message</h3>
+                    <p class="form-subtitle">Reservations or queries? Let us know!</p>
+                    <form id="cafe-contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" name="email" required placeholder="Enter your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <select id="form-subject" name="subject">
+                                <option value="general">General Inquiry</option>
+                                <option value="reservation">Table Reservation</option>
+                                <option value="party">Party / Event Booking</option>
+                                <option value="feedback">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div id="form-feedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <div class="footer-logo">
+                <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="footer-logo-img">
+                <h2 class="footer-logo-text">THE MUKBANG CAFE</h2>
+            </div>
+            <p class="footer-tagline">12 Sizzling Varieties, One Unforgettable Bite</p>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Watch us on YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+            <div class="footer-nav">
+                <a href="#about">About</a>
+                <a href="#sizzlers">Sizzlers</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2026 The Mukbang Cafe. All Rights Reserved. Designed with passion for foodies.</p>
+                <p class="footer-subtext">Shop 14, Linkway Estate, Malad West, Mumbai - 400064</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MAIN INTERACTIVE SCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
