@@ -5,21 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="The Mukbang Cafe in Malad West, Mumbai is famous for its 12 signature varieties of sizzling, piping hot sizzlers. Indulge in large portions and bold flavors.">
     <title>The Mukbang Cafe | 12 Varieties of Sizzlers | Malad West, Mumbai</title>
+    
+    <!-- Critical Resource Preloads -->
+    <link rel="preload" href="assets/logo.webp" as="image">
+    <link rel="preload" href="assets/hero-fallback.webp" as="image">
+    
     <!-- Google Fonts: Bebas Neue, Outfit, Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    </noscript>
+    
     <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+    
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Main Interactive Script (Deferred) -->
+    <script src="script.js" defer></script>
 </head>
 <body>
 
     <!-- PRELOADER -->
     <div id="preloader" class="preloader">
         <div class="preloader-content">
-            <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="preloader-logo">
+            <img src="assets/logo.webp" alt="The Mukbang Cafe Logo" class="preloader-logo" width="90" height="90">
             <h1 class="preloader-title">THE MUKBANG CAFE</h1>
             <div class="steam-container">
                 <span class="steam-line line-1"></span>
@@ -37,7 +53,7 @@
     <nav id="navbar" class="navbar">
         <div class="navbar-container">
             <a href="#hero" class="nav-logo">
-                <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="logo-img">
+                <img src="assets/logo.webp" alt="The Mukbang Cafe Logo" class="logo-img" width="45" height="45">
                 <span class="logo-text">MUKBANG<span>CAFE</span></span>
             </a>
             <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
@@ -63,7 +79,7 @@
     <!-- HERO SECTION -->
     <section id="hero" class="hero">
         <div class="video-overlay"></div>
-        <video autoplay muted loop playsinline class="hero-video" id="hero-video" poster="assets/hero-fallback.jpg">
+        <video autoplay muted loop playsinline class="hero-video" id="hero-video" poster="assets/hero-fallback.webp">
             <source src="assets/sizzler-hero.mp4" type="video/mp4">
             Your browser does not support the video tag.
         </video>
@@ -88,7 +104,7 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-image-wrapper scroll-reveal-left">
-                    <img src="assets/about-cafe.jpg" alt="Piping hot sizzler at The Mukbang Cafe" class="about-img">
+                    <img src="assets/about-cafe.webp" alt="Piping hot sizzler at The Mukbang Cafe" class="about-img" loading="lazy" width="800" height="800">
                     <div class="experience-badge">
                         <span class="badge-num">12</span>
                         <span class="badge-text">Sizzler<br>Varieties</span>
@@ -138,7 +154,7 @@
                 <!-- Card 1 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-1.jpg" alt="The Bombay Masala Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-1.webp" alt="The Bombay Masala Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag spicy-tag"><i class="fa-solid fa-pepper-hot"></i> Local Fusion</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -154,7 +170,7 @@
                 <!-- Card 2 -->
                 <div class="sizzler-card scroll-reveal best-seller">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-2.jpg" alt="The Paneer Shashlik Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-2.webp" alt="The Paneer Shashlik Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag bestseller-tag"><i class="fa-solid fa-star"></i> Best Seller</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -170,7 +186,7 @@
                 <!-- Card 3 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-3.jpg" alt="The Malad West Special Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-3.webp" alt="The Malad West Special Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag chef-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Signature</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -186,7 +202,7 @@
                 <!-- Card 4 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-4.jpg" alt="The Tandoori Fusion Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-4.webp" alt="The Tandoori Fusion Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag tandoor-tag"><i class="fa-solid fa-drumstick-bite"></i> Clay Oven</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -202,7 +218,7 @@
                 <!-- Card 5 -->
                 <div class="sizzler-card scroll-reveal best-seller">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-3.jpg" alt="The Cheesy Peri-Peri Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-3.webp" alt="The Cheesy Peri-Peri Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag bestseller-tag"><i class="fa-solid fa-fire"></i> Most Ordered</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -218,7 +234,7 @@
                 <!-- Card 6 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-2.jpg" alt="The Triple Schezwan Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-2.webp" alt="The Triple Schezwan Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag spicy-tag"><i class="fa-solid fa-pepper-hot"></i> Spicy</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -234,7 +250,7 @@
                 <!-- Card 7 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-4.jpg" alt="The Mexican Smoke Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-4.webp" alt="The Mexican Smoke Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag exotic-tag"><i class="fa-solid fa-earth-americas"></i> Mexican</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -250,7 +266,7 @@
                 <!-- Card 8 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-1.jpg" alt="The Italian Herb & Alfredo Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-1.webp" alt="The Italian Herb & Alfredo Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag cream-tag"><i class="fa-solid fa-cheese"></i> Creamy</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -266,7 +282,7 @@
                 <!-- Card 9 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-4.jpg" alt="The BBQ Cottage Cheese Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-4.webp" alt="The BBQ Cottage Cheese Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag bbq-tag"><i class="fa-solid fa-drumstick-bite"></i> Smoky</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -282,7 +298,7 @@
                 <!-- Card 10 -->
                 <div class="sizzler-card scroll-reveal best-seller">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-2.jpg" alt="The Mukbang Monster Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-2.webp" alt="The Mukbang Monster Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag monster-tag"><i class="fa-solid fa-crown"></i> Mukbang Special</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -298,7 +314,7 @@
                 <!-- Card 11 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-1.jpg" alt="The Classic Indo-Chinese Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-1.webp" alt="The Classic Indo-Chinese Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag oriental-tag"><i class="fa-solid fa-bowl-food"></i> Indo-Chinese</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -314,7 +330,7 @@
                 <!-- Card 12 -->
                 <div class="sizzler-card scroll-reveal">
                     <div class="sizzler-img-box">
-                        <img src="assets/sizzler-3.jpg" alt="The Veggie Supreme Sizzler" class="sizzler-card-img">
+                        <img src="assets/sizzler-3.webp" alt="The Veggie Supreme Sizzler" class="sizzler-card-img" loading="lazy" width="600" height="600">
                         <span class="sizzler-tag light-tag"><i class="fa-solid fa-seedling"></i> Healthy Choice</span>
                     </div>
                     <div class="sizzler-card-body">
@@ -468,37 +484,37 @@
             <!-- Masonry Grid -->
             <div class="gallery-grid scroll-reveal">
                 <div class="gallery-item" data-index="1">
-                    <img src="assets/gallery/gallery-1.jpg" alt="Sizzling Paneer Shashlik closeup" class="gallery-img">
+                    <img src="assets/gallery/gallery-1.webp" alt="Sizzling Paneer Shashlik closeup" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
                 </div>
                 <div class="gallery-item" data-index="2">
-                    <img src="assets/gallery/gallery-2.jpg" alt="Steaming Schezwan noodles on platter" class="gallery-img">
+                    <img src="assets/gallery/gallery-2.webp" alt="Steaming Schezwan noodles on platter" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
                 </div>
                 <div class="gallery-item" data-index="3">
-                    <img src="assets/gallery/gallery-3.jpg" alt="Cheesy peri peri fries pulling apart" class="gallery-img">
+                    <img src="assets/gallery/gallery-3.webp" alt="Cheesy peri peri fries pulling apart" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
                 </div>
                 <div class="gallery-item" data-index="4">
-                    <img src="assets/gallery/gallery-4.jpg" alt="Exotic Mexican sizzler served hot" class="gallery-img">
+                    <img src="assets/gallery/gallery-4.webp" alt="Exotic Mexican sizzler served hot" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
                 </div>
                 <div class="gallery-item" data-index="5">
-                    <img src="assets/gallery/gallery-5.jpg" alt="Cozy cafe environment with neon glow" class="gallery-img">
+                    <img src="assets/gallery/gallery-5.webp" alt="Cozy cafe environment with neon glow" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
                 </div>
                 <div class="gallery-item" data-index="6">
-                    <img src="assets/gallery/gallery-6.jpg" alt="Signature Mukbang sizzler serving" class="gallery-img">
+                    <img src="assets/gallery/gallery-6.webp" alt="Signature Mukbang sizzler serving" class="gallery-img" loading="lazy" width="800" height="800">
                     <div class="gallery-overlay">
                         <span class="gallery-zoom-icon"><i class="fa-solid fa-maximize"></i></span>
                     </div>
@@ -696,7 +712,7 @@
     <footer class="footer">
         <div class="container text-center">
             <div class="footer-logo">
-                <img src="assets/logo.png" alt="The Mukbang Cafe Logo" class="footer-logo-img">
+                <img src="assets/logo.webp" alt="The Mukbang Cafe Logo" class="footer-logo-img" loading="lazy" width="60" height="60">
                 <h2 class="footer-logo-text">THE MUKBANG CAFE</h2>
             </div>
             <p class="footer-tagline">12 Sizzling Varieties, One Unforgettable Bite</p>
@@ -725,8 +741,5 @@
             </div>
         </div>
     </footer>
-
-    <!-- MAIN INTERACTIVE SCRIPT -->
-    <script src="script.js"></script>
 </body>
 </html>
